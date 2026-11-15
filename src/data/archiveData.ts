@@ -143,23 +143,6 @@ const seeds: ArchiveSeed[] = [
       synopsis: 'Published by FGS Productions in 2023. The original upload credits X-men as the brand, The Friday as the agency, and FGS Production as the production house.',
     },
   },
-  {
-    id: 'fun-sport-live-your-dream-world-cup-2022',
-    title: 'FUN SPORT — LIVE YOUR DREAM CÙNG WORLD CUP 2022',
-    category: 'tvc',
-    sourceUrl: 'https://www.youtube.com/watch?v=SVl43eHuFVg',
-    youtubeId: 'SVl43eHuFVg',
-    image: 'tvc-fun-sport-world-cup-2022.jpg',
-    year: '2022',
-    author: 'Fun Sport Game',
-    duration: '1 Min 32 Sec',
-    details: {
-      director: 'To be updated',
-      cast: 'See official credits',
-      logline: 'A World Cup 2022 campaign film encouraging people to pursue their passion for football.',
-      synopsis: 'Published by Fun Sport Game for the Live Your Dream campaign during World Cup 2022. The original upload combines a brand-led campaign message with a promotional call to action.',
-    },
-  },
 
   { id: 'bay-ngot-ngao-house-rules', title: 'BẪY NGỌT NGÀO — HOUSE RULES', category: 'house-rule', sourceUrl: 'https://www.youtube.com/watch?v=ibLDjoFT8zk', image: 'house-rule-bay-ngot-ngao.jpg', year: '2022', youtubeId: 'ibLDjoFT8zk', author: 'CJ ENM Vietnam' },
   { id: 'bo-gia-house-rule', title: 'BỐ GIÀ — HOUSE RULE', category: 'house-rule', sourceUrl: 'https://www.youtube.com/watch?v=omw7O1X4CNA', image: 'house-rule-bo-gia.jpg', year: '2021', youtubeId: 'omw7O1X4CNA', author: 'Galaxy Studio' },
@@ -187,7 +170,6 @@ const thumbnailScales: Partial<Record<string, number>> = {
   'tvc-song-nhu-y-bumper.jpg': 1.35,
   'tvc-nivea-silver-protect.jpg': 1.01,
   'mv-muc-ha-vo-nhan.jpg': 1.02,
-  'tvc-fun-sport-world-cup-2022.jpg': 1.02,
 };
 
 export const archiveFilms: FilmItem[] = seeds.map((item) => ({
